@@ -24,7 +24,7 @@ public class SceneReference : ScriptableObject
 
 #if UNITY_EDITOR
 [CustomEditor(typeof(SceneReference))]
-public class TestSceneEditor : Editor
+public class SceneReferenceEditor : Editor
 {
     SerializedProperty m_asset;
     SerializedProperty m_cachedName;
